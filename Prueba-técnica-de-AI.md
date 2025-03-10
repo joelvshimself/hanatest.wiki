@@ -1,0 +1,1 @@
+aqui explicacion de la ia
