@@ -1,1 +1,4 @@
-aqui explicacion de la ia
+La estrategia de pruebas se divide en pruebas estáticas, que incluyen pruebas funcionales para verificar los requerimientos específicos del sistema, pruebas UI/UX para evaluar la experiencia y accesibilidad del usuario, y pruebas de rendimiento para medir la eficiencia del sistema en términos de tiempos de carga y latencia. Por otro lado, las pruebas dinámicas abarcan pruebas de integración, seguridad, y regresión para asegurar la integridad y seguridad del sistema ante cambios y vulnerabilidades potenciales.
+
+El alcance de las pruebas incluye componentes cruciales del sistema como la autenticación de usuarios, el dashboard de KPIs, la gestión de órdenes y perfiles, notificaciones en tiempo real y el registro de transacciones, asegurando que cada elemento funcione correctamente y sea compatible con navegadores modernos y bases de datos no relacionales.
+[Plan de Prueba](https://docs.google.com/document/d/1kjo0OfSq8jLawlqtFaLt2Ib5k865_n8jKyQNQe1gxZA/edit?usp=sharing)
