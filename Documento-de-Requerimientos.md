@@ -1,1 +1,1 @@
-Se adjunta acceso al docx con toda la informacion relevante a requermientos [Documento requerimientos](https://docs.google.com/document/d/1d3VUhBMFvYa3ptZrUK7qasU-F5kwadpU/edit?usp=sharing&ouid=114020579925563867727&rtpof=true&sd=true)
+Se adjunta acceso al docx con toda la información relevante a requerimientos [Documento requerimientos](https://docs.google.com/document/d/1d3VUhBMFvYa3ptZrUK7qasU-F5kwadpU/edit?usp=sharing&ouid=114020579925563867727&rtpof=true&sd=true)
