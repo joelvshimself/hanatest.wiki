@@ -3,4 +3,4 @@ La propuesta detalla cada aspecto del proyecto, desde la propuesta de valor, que
 El documento organiza la información en secciones que incluyen el modelo de negocio, la estructura del trabajo (WBS), estrategias de comunicación para una coordinación efectiva entre los diferentes stakeholders, un plan de riesgos con medidas de mitigación detalladas, un calendario de ceremonias Scrum para la gestión ágil del proyecto, y métricas de Scrum para monitorizar el progreso del proyecto.
 
 Adjunto del documento al plan de proyecto 
-[Documento_SRS_Ultimo_Equipo.docx.pdf](https://github.com/user-attachments/files/19197013/Documento_SRS_Ultimo_Equipo.docx.pdf)
+[https://docs.google.com/document/d/1-HbCTUrIjsWS9tyOnLhvOsum46Fygkb-LmntmD9882Q/edit?usp=sharing](Plan de proyecto)
